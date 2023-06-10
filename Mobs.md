@@ -15,7 +15,7 @@ Mobs that compose a faction are rarely meant to be used in isolation. Instead, t
 Leader mobs typically have multiple follower presets which are randomly chosen from whenever the leader spawns.
 
 ### Tiers
-Every faction has five encounters. An 'easy' encounter, a 'hard' encounter, and a 'mythical' encounter, in addition to a 'world boss' and a special mob. 
+Factions have five types of encounters: easy, hard, mythical, world boss, and special mob.
 * The easy encounter introduces players to a faction's unique twist and presents a fair challenge if players have the appropriate gear.
 * The hard encounter is a more formidable test but remains beatable with the expected equipment.
 * The mythical encounter is a modified version of the easy _or_ hard encounter, varying by faction. Mobs are stronger and have enhanced abilities that upset the usual strategy used to deal with the normal version of the encounter. It is designed to be highly challenging, requiring high skill or powerful equipment.
