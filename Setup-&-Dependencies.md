@@ -3,7 +3,7 @@ To run the server, the user should open a `Command Prompt/Terminal window`, and 
 
 # Requirements
 To run the server, you must first install certain dependencies:
-* JDK 17 or later (20 Recommended). See [here](https://jdk.java.net/20/) for a download link.
+* JDK 17 or later (20 Recommended). See [here](https://www.oracle.com/uk/java/technologies/downloads/) for a download link.
 * purpur.jar for Minecraft 1.18.2 (Build 1632 recommended). See [here](https://purpurmc.org/downloads/1.18.2) for a download link. Once downloaded, place the file on the root folder of the repository.
 * [ProtocolLib-5.0.0.jar](https://github.com/dmulloy2/ProtocolLib/releases/tag/5.0.0), [LibsDisguises-10.0.35-Free.jar](https://www.spigotmc.org/resources/libs-disguises-free.81/update?update=502514), [MythicMobs-5.2.6.jar](https://mythiccraft.io/index.php?pages/official-mythicmobs-download/), all of which should be placed in the plugins folder.
 
