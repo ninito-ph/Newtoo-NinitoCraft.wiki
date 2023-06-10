@@ -1,8 +1,6 @@
 # Overview
 Mobs in the project are designed to give a vanilla-ish combat experience in Minecraft, with design twists being introduced for each 'faction'. These twists are intended to change the way the player approaches combat.
 
-# Design Philosophy
-
 ## Factions
 Mobs are grouped into thematic-organised factions. For example, there exists the Water faction, which is thematically centered around water-related creatures, like merfolk, sunken pirates, water elementals, sirens, etc. Factions are designed to be dealt with increasingly powerful equipment, ranging from wooden swords (in the case of the Bandits faction) to diamond gear and beyond (in the case of the Water faction, among others).
 
