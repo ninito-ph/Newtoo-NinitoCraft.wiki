@@ -21,4 +21,4 @@ Once the server has been configured to your liking, simply run `Start Server.ps1
 Once you are in-game, you will want to familiarise yourself with the [MythicMobs commands](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Commands-and-Permissions). The most important commands for testing are:
 * `/mm m spawn <mob name> <quantity, optional, default 1>` - spawns the specified MythicMob. 
 * `/mm m killall` - kills all living MythicMobs
-* `/mm reload` - reloads the MythicMobs plugin, causing it to load any changes done to mob, item and skill files.
+* `/mm reload` - reloads the MythicMobs plugin, causing it to load any changes done to mob, item and skill files. Notably, mobs that have already been spawned will not be updated with the latest changes. You must spawn any mobs again.
