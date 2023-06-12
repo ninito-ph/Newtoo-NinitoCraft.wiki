@@ -1,7 +1,7 @@
 Mobs in the project are designed to give a vanilla-ish combat experience in Minecraft, with design twists being introduced for each 'faction'. These twists are intended to change the way the player approaches combat.
 
 ## Factions
-Mobs are grouped into thematic-organised factions. For example, there exists the Water faction, which is thematically centered around water-related creatures, like merfolk, sunken pirates, water elementals, sirens, etc. Factions are designed to be dealt with increasingly powerful equipment, ranging from wooden swords (in the case of the Bandits faction) to diamond gear and beyond (in the case of the Water faction, among others).
+Mobs are grouped into thematically-organised factions. For example, there exists the Water faction, which is thematically centered around water-related creatures, like merfolk, sunken pirates, water elementals, sirens, etc. Factions are designed to be dealt with increasingly powerful equipment, ranging from wooden swords (in the case of the Bandits faction) to diamond gear and beyond (in the case of the Water faction, among others).
 
 ## Design Twist
 Every faction has a design twist which is incorporated into the abilities of every mob. As an example, the Hivefolk faction is designed around their unique ability to spawn _Larvae_, which are silverfish that have a chance of 'evolving' into regular Hivefolk mobs whenever they attack the player. In this way, the challenge of fighting against Hivefolk encounters is not just managing movement, health and attacks, but also the self-replicating abilities of the numerous _Larvae_.
