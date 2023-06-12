@@ -1,8 +1,3 @@
-
-
-# Starting the server
-To run the server, the user should open a `Command Prompt/Terminal window`, and call `start.bat`. The server is configured to use 8GB RAM by default - if this is not desired for your host system, input your desired amount. At least 4GB is recommended.
-
 # Setting up requirements
 To run the server, you must first install certain dependencies:
 * The repository itself. Clone the repository.
