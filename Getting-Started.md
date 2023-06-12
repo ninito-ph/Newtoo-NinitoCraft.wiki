@@ -14,7 +14,7 @@ To run the server, you must first install certain dependencies:
 These additional plugins and requirements may make your development and testing experience better.
 * [EssentialsX-2.20.0.jar](https://essentialsx.net/downloads.html) for various useful commands that can be leveraged during testing. For example, it provides kit commands, as well as better spawn configuration. This is highly useful in playtesting.
 * [Multiverse-Core-4.3.1.jar](https://www.spigotmc.org/resources/multiverse-core.390/update?update=424085) for creating 'arena' worlds. Playtesting is best done in multiple, stable, non-variable environments. Multiverse-Core allows for creating such worlds easily.
-* [SkinsRestorer-14.2.1.jar](https://www.spigotmc.org/resources/skinsrestorer.2124/) If you are running your server in offline mode for testing. LibsDisguises will be unable to load skins in offline mode unless this plugin is installed.
+* [SkinsRestorer-14.2.1.jar](https://www.spigotmc.org/resources/skinsrestorer.2124/) if you are running your server in offline mode for testing. LibsDisguises will be unable to load skins in offline mode unless this plugin is installed.
 
 ## Configuring your server
 Once all dependencies are installed, run `Start Server.ps1` from a Command Prompt or Terminal window. This will automatically generate the `server.properties` file, and start the server. If you wish to change any of the server properties, stop the server and edit them.
