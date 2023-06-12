@@ -1,4 +1,3 @@
-# Overview
 Mobs in the project are designed to give a vanilla-ish combat experience in Minecraft, with design twists being introduced for each 'faction'. These twists are intended to change the way the player approaches combat.
 
 ## Factions
