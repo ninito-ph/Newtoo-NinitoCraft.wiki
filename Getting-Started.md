@@ -24,6 +24,6 @@ Once you are in-game, you will want to familiarise yourself with the [MythicMobs
 * `/mm reload` - reloads the MythicMobs plugin, causing it to load any changes done to mob, item and skill files. Notably, mobs that have already been spawned will not be updated with the latest changes. You must spawn any mobs again.
 
 ## Command Aliases
-The server's `command.yml` file contains two commands to accelerate development:
+The server's `commands.yml` file contains two commands to accelerate development:
 * `/r` Shorthand for 'reset' - the command heals the player, repairs player equipment, kills all mobs (including Mythic Mobs), and reloads MythicMobs.
 * `/s <mob name>` Shorthand for 'spawn' - the command spawns the given MythicMob.
